@@ -105,3 +105,37 @@ button,a { font:inherit; }
 .releaseVerification code { display:block; overflow-wrap:anywhere; margin:10px 0; }
 .releaseVerification a { color:var(--blue-deep); }
 @media(max-width:850px) { .releaseGrid { grid-template-columns:1fr; } }
+
+/* Current Studio release: real app photography and a clear update path. */
+:root { --ink:#242738; --muted:#6a7083; --blue:#a7adff; --blue-deep:#5c64d8; --paper:#f6f7fa; }
+.heroLinks { display:flex; gap:24px; justify-content:center; flex-wrap:wrap; margin-top:24px; font-size:13px; }
+.heroLinks a { color:var(--muted); text-underline-offset:5px; }
+.heroLinks a:hover { color:var(--blue-deep); }
+a:focus-visible,summary:focus-visible { outline:3px solid var(--blue-deep); outline-offset:5px; }
+.updateWelcome { border:1px solid var(--line); background:#fff; border-radius:28px; padding:38px; box-shadow:0 20px 60px #24273806; }
+.updateWelcome h3 { font-size:clamp(30px,4vw,46px); line-height:1.08; letter-spacing:-.045em; margin:0 0 22px; }
+.updateWelcome p:not(.eyebrow) { color:var(--muted); font-size:16px; line-height:1.75; }
+.updateWelcome a { display:inline-block; color:var(--blue-deep); font-size:14px; font-weight:650; text-underline-offset:5px; margin-top:8px; }
+.versionPill { display:table; margin-top:26px; font-size:12px; padding:8px 12px; border-radius:30px; color:var(--blue-deep); background:#5c64d80c; }
+.screenshots { padding-top:0; }
+.sectionHeading>p:not(.eyebrow) { max-width:640px; font-size:17px; line-height:1.7; color:var(--muted); margin-bottom:30px; }
+.shotGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:32px 26px; }
+.shot { min-width:0; margin:0; }
+.shot-wide { grid-column:1/-1; }
+.shotImage { display:block; border:1px solid #24273818; border-radius:18px; overflow:hidden; box-shadow:0 14px 40px #24273809; background:white; transition:box-shadow .2s; }
+.shotImage:hover { box-shadow:0 18px 50px #24273817; }
+.shotImage img { display:block; width:100%; height:auto; }
+.shot figcaption { padding:21px 4px 7px; }
+.shot h3 { font-size:22px; margin:0 0 8px; letter-spacing:-.035em; }
+.shot p { font-size:15px; line-height:1.7; color:var(--muted); margin:0; max-width:750px; }
+.sampleNote { font-size:12px; line-height:1.6; color:var(--muted); margin:24px 0 0; }
+.updates { padding-top:30px; }
+.updateSteps { padding:0; list-style:none; border-top:1px solid var(--line); }
+.updateSteps li { display:flex; gap:28px; padding:28px 0; border-bottom:1px solid var(--line); }
+.updateSteps li>span { color:var(--blue-deep); font-size:12px; font-weight:750; padding-top:6px; }
+.updateSteps h3 { font-size:23px; letter-spacing:-.035em; margin:0 0 10px; }
+.updateSteps p,.updateFootnote { font-size:15px; color:var(--muted); line-height:1.75; margin:0; max-width:780px; }
+.updateFootnote { font-size:13px; margin-top:22px; }
+@media(max-width:850px) { .shotGrid { gap:26px; } .updateWelcome { padding:28px; } }
+@media(max-width:600px) { .shotGrid { grid-template-columns:1fr; } .shot-wide { grid-column:auto; } .shotImage { border-radius:10px; } .shot h3 { font-size:21px; } .heroLinks { gap:18px; } .updateSteps li { gap:18px; } }
+section[id] { scroll-margin-top:28px; }
