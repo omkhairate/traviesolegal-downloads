@@ -5,24 +5,30 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.traviesolegal.app</sparkle:bundleIdentifier>
         <title>TraviesoLegal</title>
         <item>
-            <title>0.14.4</title>
-            <pubDate>Tue, 01 Dec 2026 03:28:30 +0100</pubDate>
+            <title>0.14.5</title>
+            <pubDate>Tue, 01 Dec 2026 03:50:19 +0100</pubDate>
             <link>https://omkhairate.github.io/traviesolegal-downloads/</link>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>0.14.4</sparkle:shortVersionString>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>0.14.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[The om. logo now opens Om Khairate’s portfolio.
+            <description sparkle:format="markdown"><![CDATA[Your sign-in stays with you.
 
-Click the familiar logo on the welcome screen or workspace sidebar to visit https://omkhairate.github.io/ in your default browser. The logo keeps its original appearance.
+This update fixes repeated Mac-password and saved-session Keychain requests.
 
-This update is delivered inside TraviesoLegal through Check for Updates → Install and Relaunch.
+- A saved session is read once and reused; it remains protected in Keychain across launches.
+- Releases now use the existing stable internal signing identity, so macOS can recognize the app across future updates.
+- Inaccessible older credentials remain protected. If necessary, sign in once after this update to save a new session.
+- Cancelling an unlock no longer immediately requests another one. The separate optional privacy lock waits for you to choose Unlock.
+- Signing out prevents an older saved session from being restored later.
 
-The built-in password email limit is unchanged. Live AEAT reporting remains disabled, and shared-firm invoice design sync still requires its separate backend update.
+If macOS cannot save a session securely, the app explains that sign-in is temporary for that launch. Password emails retain the provider's existing limit. Live AEAT reporting remains disabled, and shared-firm invoice design sync still requires its separate backend update.
+
+This beta is internally code-signed, not notarized by Apple. The existing update-signing key and verification checks are unchanged.
 ]]></description>
-            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.4/TraviesoLegal-0.14.4.zip" length="11275824" type="application/octet-stream" sparkle:edSignature="ODrCCNLRsX9Cu986qCwDXktwstYxDo0Lnn1xZqvCI4we8PUYcybz9JAtriQdB6MxZll/rId4yhJu6E5KAXTtDg=="></enclosure>
+            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.5/TraviesoLegal-0.14.5.zip" length="11439481" type="application/octet-stream" sparkle:edSignature="+XMagBwwC/4d6ofOplhSs1NHkW/0txe1mUc+F6VqUrZu90Ec9D1EpISUIWAQ9ksjv0S4S6GWAM5ny02l3g3hDQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: kgYrHDqkPEdv6FpYrXeJW7ETyAn3zH+n/HEvCLOs6Q7wXiQ3tjXoYK9MDaPKZVRXbdoQyi70DlaHrgW0n/VcAQ==
-length: 1802
+edSignature: ml3wZ7UNtbuwSWM3Mpb0upCunLif0G8f9eoxcXKH2jGaY8h6kskBXzIX4os97RR7xZiJCa/XiTjxb1WhxDdNAQ==
+length: 2368
 -->
