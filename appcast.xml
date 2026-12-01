@@ -1,32 +1,28 @@
-<?xml version="1.0" standalone="yes"?>
-<!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
--->
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <sparkle:bundleIdentifier>com.traviesolegal.app</sparkle:bundleIdentifier>
         <title>TraviesoLegal</title>
         <item>
-            <title>0.14.3</title>
-            <pubDate>Mon, 30 Nov 2026 13:58:13 +0100</pubDate>
+            <title>0.14.4</title>
+            <pubDate>Tue, 01 Dec 2026 03:28:30 +0100</pubDate>
             <link>https://omkhairate.github.io/traviesolegal-downloads/</link>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>0.14.3</sparkle:shortVersionString>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.14.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[A calmer start, and updates delivered inside the app.
+            <description sparkle:format="markdown"><![CDATA[The om. logo now opens Om Khairate’s portfolio.
 
-- Welcome, sign-in and the workspace now share the Studio Preview's light appearance and original om. branding.
-- Setup remembers completed steps and your name draft; business and payment details can be reviewed during setup or later in Invoice Studio.
-- Password email requests show a retry time and prevent repeated clicks. Existing passwords still work while emails are limited.
-- Signed updates are delivered inside TraviesoLegal. Use TraviesoLegal → Check for Updates, then Install and Relaunch. Keep the app in Applications; no repeat DMG downloads are needed.
+Click the familiar logo on the welcome screen or workspace sidebar to visit https://omkhairate.github.io/ in your default browser. The logo keeps its original appearance.
 
-The built-in authentication email service still has a project-wide limit of two emails per hour. This release does not raise that provider limit. Live AEAT reporting remains disabled, and shared-firm invoice design sync still needs its separate backend update.
+This update is delivered inside TraviesoLegal through Check for Updates → Install and Relaunch.
+
+The built-in password email limit is unchanged. Live AEAT reporting remains disabled, and shared-firm invoice design sync still requires its separate backend update.
 ]]></description>
-            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.3/TraviesoLegal-0.14.3.zip" length="11273599" type="application/octet-stream" sparkle:edSignature="qfw65H705dHI7UH9YLi9OnmKczIqtwQxTEUnub41TjOxZWVPrqcMGU6liT+PkyDpjBMYm+UdfoUET6Lwvn0wCQ=="/>
+            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.4/TraviesoLegal-0.14.4.zip" length="11275824" type="application/octet-stream" sparkle:edSignature="ODrCCNLRsX9Cu986qCwDXktwstYxDo0Lnn1xZqvCI4we8PUYcybz9JAtriQdB6MxZll/rId4yhJu6E5KAXTtDg=="></enclosure>
         </item>
     </channel>
-</rss>
-<!-- sparkle-signatures:
-edSignature: IEpeV6Sz/Tok1gAlEIdc7S3dKxunjtv2ESsCM5qtOzXRxKpa9kw0qICmuP+WyfrSEcXA8brGri6hNh8hM94gBg==
-length: 2192
+</rss><!-- sparkle-signatures:
+edSignature: kgYrHDqkPEdv6FpYrXeJW7ETyAn3zH+n/HEvCLOs6Q7wXiQ3tjXoYK9MDaPKZVRXbdoQyi70DlaHrgW0n/VcAQ==
+length: 1802
 -->
