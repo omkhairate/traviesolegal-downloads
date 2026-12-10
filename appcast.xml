@@ -5,25 +5,26 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <sparkle:bundleIdentifier>com.traviesolegal.app</sparkle:bundleIdentifier>
         <title>TraviesoLegal</title>
         <item>
-            <title>0.14.7</title>
-            <pubDate>Thu, 10 Dec 2026 11:56:11 +0000</pubDate>
+            <title>0.14.8</title>
+            <pubDate>Thu, 10 Dec 2026 12:10:12 +0000</pubDate>
             <link>https://omkhairate.github.io/traviesolegal-downloads/</link>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>0.14.7</sparkle:shortVersionString>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.14.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[Every password requirement is visible while you type.
+            <description sparkle:format="markdown"><![CDATA[Sign in with your email and password.
 
-- Checkmarks show when you have reached 12 characters and added a lowercase letter, an uppercase letter, a number, and an accepted symbol.
-- A separate checkmark confirms that both entries match. The save button becomes available when every requirement is met.
-- English and Spanish guidance is available during setup and when changing a password in Settings.
+- New staff open their invitation, choose a password and finish setting up their profile.
+- Returning staff sign in with their existing email and password.
+- Password reset remains available by email.
+- Authenticator enrolment and verification are no longer part of the firm’s sign-in flow.
 
 This beta uses the existing internal signing certificate and has not been notarized by Apple.
 
 ]]></description>
-            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.7/TraviesoLegal-0.14.7.zip" length="11467003" type="application/octet-stream" sparkle:edSignature="mB+WeHBAmbIqoajaSnU0AbfHzhFZo8o8/GiPfy2KtOZvmHC05r7Gt1fFS0dXGthlEpywRbMtuCqEWCSVrcCrCA=="></enclosure>
+            <enclosure url="https://github.com/omkhairate/traviesolegal-downloads/releases/download/v0.14.8/TraviesoLegal-0.14.8.zip" length="11243351" type="application/octet-stream" sparkle:edSignature="27ztDWjs7i4fiPxdXhR/l2T4aNTZIUqyS614pU94d2P8ROrhqL+nouipj2tkY9eDaTEMyNCXvEpsgkfr9SlfBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AwKRZiD5TNPL9ey23vPiB0ycHhIHd6F60h/8rWqqOAdapG0R2VXLrnyrEb+ZtRoqYF0YmtmpcJGsQOA/hmKmBQ==
-length: 1825
+edSignature: UrccsiaYqeKY4halA2UDyDBervV5OFPKtpkmqJkTNESKEl+LD/q7b1TQkhe8wrwgSLLbuEWuXt3GydG7TLe+Cw==
+length: 1742
 -->
